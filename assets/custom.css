@@ -178,4 +178,48 @@ nav label {
         text-align: right;
         padding: 0.5em;
     }
+
+    /* 1. Allow header to wrap onto a second line when needed */
+    header.header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    /* 2. Let the <label> and <ul> behave as direct children of <header> */
+    header.header nav {
+        display: contents;
+    }
+
+    /* 3. Keep the logo/title block and hamburger icon on the top row */
+    header.header > .wrap-row {
+        flex: 1 1 auto;
+    }
+
+    header.header label[for="menu"] {
+        cursor: pointer;
+    }
+
+    /* 4. Hide the checkbox and collapsed menu by default */
+    header.header #menu {
+        display: none;
+    }
+
+    header.header nav ul {
+        display: none;
+    }
+
+    /* 5. When checked, push the menu onto a full-width row below the header */
+    header.header #menu:checked ~ ul {
+        display: flex;
+        flex-direction: column;
+        flex-basis: 100%;
+        width: 100%;
+        order: 2;
+        margin-top: 1rem;
+        padding: 0;
+        list-style: none;
+        text-align: center;
+    }
 }
