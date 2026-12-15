@@ -115,7 +115,7 @@ details .prose{padding:1.3rem 1.3rem .3rem}details .prose h3:first-child{margin-
 
 /* footer */
 .site-footer{background:var(--deep);color:#fff;padding:2.5rem 0 1.5rem;margin-top:0}
-.foot-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.foot-grid{display:grid;grid-template-columns:1fr 1fr auto;gap:2rem;align-items:start}
 .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}
 .site-footer a{color:#fff;text-decoration:none;opacity:.92}.site-footer a:hover{text-decoration:underline;opacity:1}
 .site-footer h2{font-size:1rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.6rem;font-weight:600}
@@ -202,3 +202,9 @@ details .prose{padding:1.3rem 1.3rem .3rem}details .prose h3:first-child{margin-
 .contact a{text-decoration:underline}
 .urgent-sec{padding:0}.urgent{margin:2.5rem 0 2rem}
 @media (min-width:1181px) and (max-width:1230px){html:lang(es) .brand-text{display:none}}
+
+/* BABCP Accredited logo – supplied artwork, unaltered: proportional scaling only, white background, clear area >= height of the "A" */
+.site-footer a.babcp{grid-column:3;grid-row:1;justify-self:end;display:block;background:#fff;padding:14px;border-radius:12px;line-height:0;opacity:1;text-decoration:none}
+.babcp img{display:block;width:150px;height:auto;max-width:100%}
+.site-footer a.babcp:hover{opacity:1;text-decoration:none;box-shadow:0 0 0 3px rgba(255,255,255,.35)}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}.site-footer a.babcp{grid-column:1;grid-row:auto;justify-self:start;order:3}}
